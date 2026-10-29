@@ -44,3 +44,5 @@ weights/
 *.pth
 *.onnx
 *.bin
+
+AGENTS.md
